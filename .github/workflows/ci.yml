@@ -62,3 +62,4 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           uvx --from python-semantic-release semantic-release -v version
+          uvx --from python-semantic-release semantic-release -v publish
