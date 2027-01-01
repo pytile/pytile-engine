@@ -59,7 +59,8 @@ build_command = """
 
 [tool.semantic_release.branches.main]
 match = "main"
-prerelease = false
+prerelease = true
+prerelease_token = "dev"
 
 [tool.semantic_release.changelog.default_templates]
 changelog_file = "CHANGELOG.md"
