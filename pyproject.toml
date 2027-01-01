@@ -90,3 +90,7 @@ ignore_merge_commits = true
 
 [tool.semantic_release.remote]
 type = "github"
+
+[tool.semantic_release.publish]
+dist_glob_patterns = ["dist/*"]
+upload_to_vcs_release = true
