@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.2.0-dev.2 (2027-01-01)
+
+### Features
+
+- Trigger semantic versioning and CI ([#6](https://github.com/pytile/pytile-engine/pull/6),
+  [`647864d`](https://github.com/pytile/pytile-engine/commit/647864db12803a442d3e77028cd541d266ced823))
+
+
 ## v0.2.0-dev.1 (2027-01-01)
 
 ### Features
