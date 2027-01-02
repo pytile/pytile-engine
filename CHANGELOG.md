@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.2.0-dev.4 (2027-01-02)
+
+### Bug Fixes
+
+- Remove duplicated license ([#8](https://github.com/pytile/pytile-engine/pull/8),
+  [`41d31ac`](https://github.com/pytile/pytile-engine/commit/41d31ac3c2cd714e4806d87bebda636c8e77e604))
+
+
 ## v0.2.0-dev.3 (2027-01-02)
 
 ### Bug Fixes
