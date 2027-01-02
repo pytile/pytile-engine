@@ -2,6 +2,22 @@
 
 <!-- version list -->
 
+## v0.2.0-dev.3 (2027-01-02)
+
+### Bug Fixes
+
+- Apply lint ([#7](https://github.com/pytile/pytile-engine/pull/7),
+  [`867ab33`](https://github.com/pytile/pytile-engine/commit/867ab33d4017e5d2b65cf0fb56497c25312df90f))
+
+### Features
+
+- Add a TextureManager ([#7](https://github.com/pytile/pytile-engine/pull/7),
+  [`867ab33`](https://github.com/pytile/pytile-engine/commit/867ab33d4017e5d2b65cf0fb56497c25312df90f))
+
+- Add TileElement class ([#7](https://github.com/pytile/pytile-engine/pull/7),
+  [`867ab33`](https://github.com/pytile/pytile-engine/commit/867ab33d4017e5d2b65cf0fb56497c25312df90f))
+
+
 ## v0.2.0-dev.2 (2027-01-01)
 
 ### Features
